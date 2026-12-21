@@ -1,3 +1,12 @@
+---
+name: Bug report
+about: Crea un reporte para ayudarnos a mejorar
+title: '[BUG] '
+labels: bug
+assignees: ''
+---
+
+
 # Acerca de los problemas
 
 Obtenga información sobre cómo puede usar GitHub Issues para realizar un seguimiento de ideas, comentarios, tareas o errores.
